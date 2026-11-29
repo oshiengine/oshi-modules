@@ -9,3 +9,5 @@ The engine reads it from `modules.registry_url`:
 ```
 https://raw.githubusercontent.com/oshiengine/oshi-modules/main/index.json
 ```
+
+`.github/workflows/sync.yml` rebuilds the index twice an hour from the `store.json` asset of every `oshi-engine` release, and on demand with `gh workflow run sync -R oshiengine/oshi-modules`. A module version keeps the artifacts of the first release that shipped it.

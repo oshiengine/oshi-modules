@@ -1,0 +1,31 @@
+# Rebuilds index.json from oshi-engine releases. Runs on a schedule and on
+# demand (`gh workflow run sync -R oshiengine/oshi-modules`).
+name: sync
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: commit
+        run: |
+          if git diff --quiet index.json; then exit 0; fi
+          git config user.name "oshi-modules sync"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -am "Update index from oshi-engine releases"
+          git push
