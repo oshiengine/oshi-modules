@@ -40,6 +40,23 @@
               "sha256": "569652e7c8d5a7fcbb3cdf381ceee49eccf922a276393130b3487042e792ee6c"
             }
           ]
+        },
+        {
+          "version": "0.7.2",
+          "engine": ">=0.3.0",
+          "published_at": "2026-11-30T21:51:22Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/browser-0.7.2-aarch64-linux.tar.gz",
+              "sha256": "e5298ad01d930421212850ae85b357d18ada205a0af6ec503002a005e7faece2"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/browser-0.7.2-x86_64-linux.tar.gz",
+              "sha256": "e214754ff3f7a7cda31a62a08f1d883e072c61627957311fae1d649261438207"
+            }
+          ]
         }
       ]
     },
@@ -58,6 +75,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.4.0/novel-0.4.0-any.tar.gz",
               "sha256": "889f0698607414b41f27bf2837f9ddc22bc534d97bea13b0c80cfac1aa473aa6"
+            }
+          ]
+        },
+        {
+          "version": "0.4.1",
+          "engine": ">=0.4.0",
+          "published_at": "2026-11-30T21:51:22Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/novel-0.4.1-any.tar.gz",
+              "sha256": "0ea76755c8e9619dfb0a09236e40f5cda5d30d3c8c5a7b09d004dacee92bbe8e"
             }
           ]
         }
@@ -128,6 +157,18 @@
               "sha256": "0fe21dcffacfdd449894f67d6960eab411e2dcdc12e3cb3ef48dbddff80d0c0e"
             }
           ]
+        },
+        {
+          "version": "0.8.3",
+          "engine": ">=0.8.3",
+          "published_at": "2026-11-30T21:51:22Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/settings-0.8.3-any.tar.gz",
+              "sha256": "612c21bb956311e56b26f8bd8d4717d3db1cf43ac0759757f223eda1d19606a6"
+            }
+          ]
         }
       ]
     },
@@ -187,6 +228,23 @@
               "sha256": "0e62c96ddd6ae7dddee0783653e0941122e6f4fc8cc2423e55a8f78640ad514c"
             }
           ]
+        },
+        {
+          "version": "0.2.2",
+          "engine": ">=0.2.0",
+          "published_at": "2026-11-30T21:51:22Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/telegram-0.2.2-aarch64-linux.tar.gz",
+              "sha256": "d4eb6a9087a95b54ce3dbe5a97dfecadd9acee88d317939813f3c272b003d751"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/telegram-0.2.2-x86_64-linux.tar.gz",
+              "sha256": "ae11d89afd953e00069c42cadeba6b817eb3d8457fbd4c792c9c7b251849d0a6"
+            }
+          ]
         }
       ]
     },
@@ -217,6 +275,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.0/webchat-0.8.0-any.tar.gz",
               "sha256": "89536a6ec4498fc5f7a44974c634bf189e7eb39d72ff59282d2a061e32dfec8f"
+            }
+          ]
+        },
+        {
+          "version": "0.8.1",
+          "engine": ">=0.8.0",
+          "published_at": "2026-11-30T21:51:22Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/webchat-0.8.1-any.tar.gz",
+              "sha256": "5c1776d8b13ca6f89efb963d215f84e7a7c43ec6c0b1c145d7466177f3523392"
             }
           ]
         }
