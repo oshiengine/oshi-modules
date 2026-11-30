@@ -1,4 +1,50 @@
 {
   "version": 1,
-  "modules": []
+  "modules": [
+    {
+      "id": "settings",
+      "name": "Settings",
+      "kind": "ui",
+      "description": "The settings UI: character, users, memory, models, modules, keys and updates.",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "engine": ">=0.1.0",
+          "published_at": "2026-11-30T01:14:20Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.1.0/settings-0.1.0-any.tar.gz",
+              "sha256": "8394a471619a96ad480a6e29109ef1f2e9d28948dd52ad405beef2dff56777f0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "kind": "platform",
+      "description": "Talk with her through a Telegram bot.",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "engine": ">=0.1.0",
+          "published_at": "2026-11-30T01:14:20Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.1.0/telegram-0.1.0-aarch64-linux.tar.gz",
+              "sha256": "fd5780fcb1f0665ec138ad18eded44488de172addac237978eeb3abbdd56e157"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.1.0/telegram-0.1.0-x86_64-linux.tar.gz",
+              "sha256": "921302bcd55615bf6c4abc958aef829f5321c002296940b90a8baee795468460"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
