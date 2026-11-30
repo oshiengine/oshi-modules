@@ -99,6 +99,18 @@
               "sha256": "83bc44d9df67ee20fd4781107e574a5716dcdb88db209513f60a52d147862927"
             }
           ]
+        },
+        {
+          "version": "0.8.0",
+          "engine": ">=0.8.0",
+          "published_at": "2026-11-30T14:53:11Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.0/settings-0.8.0-any.tar.gz",
+              "sha256": "0fe21dcffacfdd449894f67d6960eab411e2dcdc12e3cb3ef48dbddff80d0c0e"
+            }
+          ]
         }
       ]
     },
@@ -159,6 +171,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/webchat-0.5.0-any.tar.gz",
               "sha256": "aa0912ce71aa22506bcdcc5733c96c015cea187317318fbd97d17db1409149bd"
+            }
+          ]
+        },
+        {
+          "version": "0.8.0",
+          "engine": ">=0.8.0",
+          "published_at": "2026-11-30T14:53:11Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.0/webchat-0.8.0-any.tar.gz",
+              "sha256": "89536a6ec4498fc5f7a44974c634bf189e7eb39d72ff59282d2a061e32dfec8f"
             }
           ]
         }
