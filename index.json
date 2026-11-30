@@ -18,6 +18,18 @@
               "sha256": "8394a471619a96ad480a6e29109ef1f2e9d28948dd52ad405beef2dff56777f0"
             }
           ]
+        },
+        {
+          "version": "0.3.0",
+          "engine": ">=0.3.0",
+          "published_at": "2026-11-30T01:26:53Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.3.0/settings-0.3.0-any.tar.gz",
+              "sha256": "05168ab968238c4fb26b055d6bcdda2f15c7d3733924717cab84f7385b97d18c"
+            }
+          ]
         }
       ]
     },
@@ -41,6 +53,23 @@
               "target": "x86_64-linux",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.1.0/telegram-0.1.0-x86_64-linux.tar.gz",
               "sha256": "921302bcd55615bf6c4abc958aef829f5321c002296940b90a8baee795468460"
+            }
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "engine": ">=0.2.0",
+          "published_at": "2026-11-30T01:25:12Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.2.0/telegram-0.2.0-aarch64-linux.tar.gz",
+              "sha256": "4d9f3e91a184da322f56ccc3e0d148aa859e8117376919df2463d53dddfe4b9c"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.2.0/telegram-0.2.0-x86_64-linux.tar.gz",
+              "sha256": "b9ca0e0c1af99cb9d56577e73c6ca4e4c11ad4092211038bf1f8bc77435e5335"
             }
           ]
         }
