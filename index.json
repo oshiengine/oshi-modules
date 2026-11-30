@@ -2,6 +2,51 @@
   "version": 1,
   "modules": [
     {
+      "id": "browser",
+      "name": "Browser",
+      "kind": "tool",
+      "description": "Lets her search the web and read pages, for users who have the browser feature on.",
+      "releases": [
+        {
+          "version": "0.7.0",
+          "engine": ">=0.3.0",
+          "published_at": "2026-11-30T12:48:07Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.4.0/browser-0.7.0-aarch64-linux.tar.gz",
+              "sha256": "e16735a5e40328362ede93fff081cc8e03fd111ccd7527904ce989129094fa95"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.4.0/browser-0.7.0-x86_64-linux.tar.gz",
+              "sha256": "4aba272119336cbb18986f73aecd3934db78941064b2c00491ed2b861b4ab081"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "name": "Novel",
+      "kind": "novel",
+      "description": "Novel mode: meet her in a shared world of scenes, face to face, with an optional Live2D model.",
+      "releases": [
+        {
+          "version": "0.4.0",
+          "engine": ">=0.4.0",
+          "published_at": "2026-11-30T12:48:07Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.4.0/novel-0.4.0-any.tar.gz",
+              "sha256": "889f0698607414b41f27bf2837f9ddc22bc534d97bea13b0c80cfac1aa473aa6"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "settings",
       "name": "Settings",
       "kind": "ui",
@@ -28,6 +73,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.3.0/settings-0.3.0-any.tar.gz",
               "sha256": "05168ab968238c4fb26b055d6bcdda2f15c7d3733924717cab84f7385b97d18c"
+            }
+          ]
+        },
+        {
+          "version": "0.4.0",
+          "engine": ">=0.4.0",
+          "published_at": "2026-11-30T12:48:07Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.4.0/settings-0.4.0-any.tar.gz",
+              "sha256": "19fe97ec39c398e3ebe9f4362ff0727df44bf442f1199d4f5d95bf8d5770dd2b"
             }
           ]
         }
