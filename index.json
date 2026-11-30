@@ -87,6 +87,18 @@
               "sha256": "19fe97ec39c398e3ebe9f4362ff0727df44bf442f1199d4f5d95bf8d5770dd2b"
             }
           ]
+        },
+        {
+          "version": "0.5.0",
+          "engine": ">=0.5.0",
+          "published_at": "2026-11-30T14:25:30Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/settings-0.5.0-any.tar.gz",
+              "sha256": "83bc44d9df67ee20fd4781107e574a5716dcdb88db209513f60a52d147862927"
+            }
+          ]
         }
       ]
     },
@@ -127,6 +139,86 @@
               "target": "x86_64-linux",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.2.0/telegram-0.2.0-x86_64-linux.tar.gz",
               "sha256": "b9ca0e0c1af99cb9d56577e73c6ca4e4c11ad4092211038bf1f8bc77435e5335"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webchat",
+      "name": "Web chat",
+      "kind": "ui",
+      "description": "Chat with her in the browser, like a messaging app. Themes, stickers and attachments come from sub-modules.",
+      "releases": [
+        {
+          "version": "0.5.0",
+          "engine": ">=0.5.0",
+          "published_at": "2026-11-30T14:25:30Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/webchat-0.5.0-any.tar.gz",
+              "sha256": "aa0912ce71aa22506bcdcc5733c96c015cea187317318fbd97d17db1409149bd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webchat-attachments",
+      "name": "Web chat attachments",
+      "kind": "other",
+      "description": "Lets people send photos and voice messages in the web chat, and lets her send photos from her album there.",
+      "releases": [
+        {
+          "version": "0.5.0",
+          "engine": ">=0.5.0",
+          "published_at": "2026-11-30T14:25:30Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/webchat-attachments-0.5.0-any.tar.gz",
+              "sha256": "036a1f2f7f884decde3f0731cedf4e2643b1191ca8c72da6def379a49c4945fc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webchat-stickers",
+      "name": "Web chat stickers",
+      "kind": "other",
+      "description": "A small sticker set for the web chat. She picks stickers by emoji, and people can send them too.",
+      "releases": [
+        {
+          "version": "0.5.0",
+          "engine": ">=0.5.0",
+          "published_at": "2026-11-30T14:25:30Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/webchat-stickers-0.5.0-any.tar.gz",
+              "sha256": "eba0b5785b3f58ba7349e51862feb0d1694d5fdb3a6feaa51a69143f611790b4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "webchat-themes",
+      "name": "Web chat themes",
+      "kind": "other",
+      "description": "More looks for the web chat: Sakura, Midnight and Paper.",
+      "releases": [
+        {
+          "version": "0.5.0",
+          "engine": ">=0.5.0",
+          "published_at": "2026-11-30T14:25:30Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.5.0/webchat-themes-0.5.0-any.tar.gz",
+              "sha256": "54c3305b17295186cf210b6e513dafda91d90e3af1fffbae01b09e9a5bb71c56"
             }
           ]
         }
