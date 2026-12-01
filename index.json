@@ -229,6 +229,18 @@
               "sha256": "aa32760ba37cb95471a58bc9737ca92174c56e0f2d7139926344ae8226d9edd9"
             }
           ]
+        },
+        {
+          "version": "0.12.0",
+          "engine": ">=0.12.0",
+          "published_at": "2026-12-01T05:30:27Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.12.0/settings-0.12.0-any.tar.gz",
+              "sha256": "ebb0f3e1ca0c9d022ede9faae62aaa345315579ebd605f4d30f14634a23cc889"
+            }
+          ]
         }
       ]
     },
