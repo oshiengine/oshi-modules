@@ -101,6 +101,18 @@
               "sha256": "29e73339d1f3f9b5c78c7b4de173532c08f4a35e021f2dca4f6ba04b53cd635f"
             }
           ]
+        },
+        {
+          "version": "0.11.0",
+          "engine": ">=0.10.0",
+          "published_at": "2026-12-01T04:08:42Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.11.0/novel-0.11.0-any.tar.gz",
+              "sha256": "fb48a0a648a3cdfd65330815bee67e21ce9ade1ea4ee4fe3041b96d75b28c03b"
+            }
+          ]
         }
       ]
     },
@@ -203,6 +215,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/settings-0.10.0-any.tar.gz",
               "sha256": "5ca15a31679571d64950ccf1178b68ff352f1f47cec4d4cf1f8ed6613dcc0ad0"
+            }
+          ]
+        },
+        {
+          "version": "0.11.0",
+          "engine": ">=0.11.0",
+          "published_at": "2026-12-01T04:08:42Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.11.0/settings-0.11.0-any.tar.gz",
+              "sha256": "aa32760ba37cb95471a58bc9737ca92174c56e0f2d7139926344ae8226d9edd9"
             }
           ]
         }
