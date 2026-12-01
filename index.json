@@ -89,6 +89,18 @@
               "sha256": "0ea76755c8e9619dfb0a09236e40f5cda5d30d3c8c5a7b09d004dacee92bbe8e"
             }
           ]
+        },
+        {
+          "version": "0.10.0",
+          "engine": ">=0.10.0",
+          "published_at": "2026-12-01T02:40:16Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/novel-0.10.0-any.tar.gz",
+              "sha256": "29e73339d1f3f9b5c78c7b4de173532c08f4a35e021f2dca4f6ba04b53cd635f"
+            }
+          ]
         }
       ]
     },
@@ -169,6 +181,30 @@
               "sha256": "612c21bb956311e56b26f8bd8d4717d3db1cf43ac0759757f223eda1d19606a6"
             }
           ]
+        },
+        {
+          "version": "0.9.0",
+          "engine": ">=0.8.3",
+          "published_at": "2026-12-01T00:44:17Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.9.0/settings-0.9.0-any.tar.gz",
+              "sha256": "a5ee25d4ca0a8745005d047c6e0959b26e4b3d24fd0b648022486c3986922ef5"
+            }
+          ]
+        },
+        {
+          "version": "0.10.0",
+          "engine": ">=0.10.0",
+          "published_at": "2026-12-01T02:40:16Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/settings-0.10.0-any.tar.gz",
+              "sha256": "5ca15a31679571d64950ccf1178b68ff352f1f47cec4d4cf1f8ed6613dcc0ad0"
+            }
+          ]
         }
       ]
     },
@@ -245,6 +281,40 @@
               "sha256": "ae11d89afd953e00069c42cadeba6b817eb3d8457fbd4c792c9c7b251849d0a6"
             }
           ]
+        },
+        {
+          "version": "0.2.3",
+          "engine": ">=0.2.0",
+          "published_at": "2026-11-30T22:31:42Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.4/telegram-0.2.3-aarch64-linux.tar.gz",
+              "sha256": "a83947a064dc5fcdd3dfff6705e1f2ba1703e846667ad26dec04e7e9d4a46761"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.4/telegram-0.2.3-x86_64-linux.tar.gz",
+              "sha256": "bb4d213ea351f209119968e5f6a7112c16cacc50b4131b1e8ad5086dc8afabee"
+            }
+          ]
+        },
+        {
+          "version": "0.2.4",
+          "engine": ">=0.2.0",
+          "published_at": "2026-12-01T02:40:16Z",
+          "artifacts": [
+            {
+              "target": "aarch64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/telegram-0.2.4-aarch64-linux.tar.gz",
+              "sha256": "0347bb6e8663bc1d2008467a44274a0c738f13981b360fa23fd725c921a7a8d6"
+            },
+            {
+              "target": "x86_64-linux",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/telegram-0.2.4-x86_64-linux.tar.gz",
+              "sha256": "0a2b4e5328106819829e8394b3e270385a265a27bbf845f03898901f1e17374b"
+            }
+          ]
         }
       ]
     },
@@ -287,6 +357,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.8.3/webchat-0.8.1-any.tar.gz",
               "sha256": "5c1776d8b13ca6f89efb963d215f84e7a7c43ec6c0b1c145d7466177f3523392"
+            }
+          ]
+        },
+        {
+          "version": "0.10.0",
+          "engine": ">=0.10.0",
+          "published_at": "2026-12-01T02:40:16Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.10.0/webchat-0.10.0-any.tar.gz",
+              "sha256": "f86be596183e6a7cc8e33c9f976263e957ac2916402f6219ce4623068be83b0f"
             }
           ]
         }
