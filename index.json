@@ -265,6 +265,18 @@
               "sha256": "258950cd65a49d25b9290a1fd679ae3fc4abe1ef8045ca20c3b970efaed6a45d"
             }
           ]
+        },
+        {
+          "version": "0.15.0",
+          "engine": ">=0.15.0",
+          "published_at": "2026-12-01T09:25:00Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.15.0/settings-0.15.0-any.tar.gz",
+              "sha256": "a88f2941eb94b8241e6b1c81de126a40c016647ba9d4f9f1c69703f42389a3b5"
+            }
+          ]
         }
       ]
     },
