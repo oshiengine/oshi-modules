@@ -64,7 +64,7 @@
       "id": "novel",
       "name": "Novel",
       "kind": "novel",
-      "description": "Novel mode: meet her in a shared world of scenes, face to face, with an optional Live2D model.",
+      "description": "Novel mode: meet her in a shared world of scenes, face to face, with her avatar (Live2D or Spine).",
       "releases": [
         {
           "version": "0.4.0",
@@ -123,6 +123,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.16.0/novel-0.16.0-any.tar.gz",
               "sha256": "94fc3e35a25276faa8085de5546b3552a61c1b8e37899d2ec86ead713b8e5859"
+            }
+          ]
+        },
+        {
+          "version": "0.16.1",
+          "engine": ">=0.16.0",
+          "published_at": "2026-12-05T00:51:47Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.17.1/novel-0.16.1-any.tar.gz",
+              "sha256": "f37f2f8b9546447de98c08df655891ffe3ada60ddd0fee63e1534d02984eea88"
             }
           ]
         }
@@ -311,6 +323,18 @@
               "target": "any",
               "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.17.0/settings-0.17.0-any.tar.gz",
               "sha256": "4ced4e1fb0a3e3362325654be527803c96ee13b9db0b807472bed51341e70c87"
+            }
+          ]
+        },
+        {
+          "version": "0.17.1",
+          "engine": ">=0.17.0",
+          "published_at": "2026-12-05T00:51:47Z",
+          "artifacts": [
+            {
+              "target": "any",
+              "url": "https://github.com/oshiengine/oshi-engine/releases/download/v0.17.1/settings-0.17.1-any.tar.gz",
+              "sha256": "5e6d57ac99299eac416b08babe66719619b180df241906096ebd6fb8c46b2863"
             }
           ]
         }
